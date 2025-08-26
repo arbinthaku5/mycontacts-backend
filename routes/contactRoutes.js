@@ -1,5 +1,5 @@
 const express = require("express");
-const router=express.Router();
+const router = express.Router();
 const {
     getContacts,
     createContact,
@@ -12,4 +12,4 @@ router.route("/").get(getContacts).post(createContact);
 
 router.route("/:id").put(updateContact).delete(deleteContact).get(getContact);
 
-module.exports=router;
+module.exports = router;
